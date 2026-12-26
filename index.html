@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+content="width=device-width,
+initial-scale=1.0">
+    <title>CampusConnect</title>
+
+    <link rel="stylesheet"
+href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>CampusConnect</h1>
+        <p>Your student Career Management 
+platform</p>
+    </header>
+
+    <main class="dashboard">
+
+        <h2>Dashboard Overview</h2>
+        <p>Welcome back! Manage your career 
+    journey.</p>
+
+    <section class="card">
+
+        <div class="stats">
+            <h3>total Applications</h3>
+            <h2 id="totalCount">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Selected</h3>
+            <h2 id="SelectedCount">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Interview</h3>
+            <h2 id="interviewCount">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>rejected</h3>
+            <h2 id="rejectedCount">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Applied</h3>
+            <h2 id="AppliedCount">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Pending</h3>
+            <h2 id="PendingCount"></h2>
+        </div>
+
+    </section>
+
+<section class="applications-section">
+
+        <section class="analytics-section">
+        <h2>Application Analytics</h2>
+
+        <div class="analytics-card">
+            <div class="analytics-item">
+            <h3 id="analyticsTotal">0</h3>
+            <p>Total Applications</p>
+        </div>
+
+        <div class="analytics-item">
+            <h3 id="analyticsSelected">0</h3>
+            <p>selected</p>
+        </div>
+
+        <div class="analytics-item">
+            <h3 id="analyticsRejected">0</h3>
+            <p>Rejected</p>
+        </div>
+
+        <div class="analytics-item">
+            <h3 id="analyticsInterview">0</h3>
+            <p>Interview</p>
+        </div>
+
+        <div class="analytics-item">
+            <h3 id="analyticsPending">0</h3>
+            <p>Pending</p>
+        </div>
+
+        <div class="analytics-item">
+            <h3 id="analyticsApplied">0</h3>
+            <p>Applied</p>
+        </div>
+    </div>
+</section>
+
+        <h2>recent Applications</h2>
+
+        <table>
+            <tr>
+                <th>Company</th>
+                <th>Role</th>
+                <th>Status</th>
+            </tr>
+
+            <tbody id="recentApplicationsBody">
+            </tbody>
+        </table>
+        </section>
+      
+    <section
+    class="upcoming-deadlines-section">
+        <h2>Upcoming Deadlines</h2>
+        <div id="upcomingDeadlines">
+        <p>No upcoming deadline yet.</p>
+        </div>
+    <section>
+
+    </main>
+
+    <section id="followup-reminder-section">
+        <h2>Follow-up Reminders</h2>
+        <div id="followUpreminders">
+            No follow-up reminders.
+        </div>
+        <div class="followup-history-section">
+            <h3>Follow-up History</h3>
+            <div id="followUpHistory">
+                No completed follow-ups yet.
+            </div>
+        </div>
+    </section>
+
+<div class="stats-container">
+    <div class="stat-card">
+        <h3>Total Application</h3>
+    <p id="totalApplications">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Pending</h3>
+        <p id="pendingApplications">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Selected</h3>
+        <p id="selectedApplications">0</p>
+    </div>
+    <div class="stat-card">
+        <h3>Interview</h3>
+        <p id="interviewApplications">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Rejected</h3>
+        <p id="rejectedApplications">0</p>
+    </div>
+    <div class="stat-card">
+        <h3>Applied</h3>
+        <p id="appliedApplications">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>HighPriority</h3>
+        <p id="highPriorityCount">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>MediumPriority</h3>
+        <p id="mediumPriorityCount">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>LowPriority</h3>
+        <p id="lowPriorityCount">0</p>
+    </div>
+
+</div>
+
+<section class="applications-section">
+    <h2>My Applications</h2>
+<input
+    type="text"
+    id="searchApplication"
+    placeholder="search job role..."
+    >
+<select id="statusFilter">
+    <option value="all">All Applications</option>
+        <option value="pending">Pending
+</option>
+        <option value="selected">Selected
+</option>
+        <option value="applied">Applied
+</option>
+        <option value="rejected">Rejected
+</option>
+        <option value="interview">Interview
+</option>
+</select>
+<select id="sortApplications">
+    <option value="default">Default
+Order</option>
+    <option value="az">Company Name
+(A-Z)</option>
+    <option value="za">Company Name
+(Z-A)</option>
+
+    <option value="latest">Latest Application 
+    First</option>
+    <option value="high">High Priority 
+    First</option>
+</select>
+
+<div class="add-application">
+    <h3>Add New Application</h3>
+
+    <input type="text" id="companyName"
+    placeholder="Company Name">
+
+    <input type="text" id="jobRole"
+    placeholder="Job Role">
+
+    <label for="deadLine">Application
+    Deadline:</label>
+    <input type="date" id="deadline">
+
+    <label for="followUpDate">Follow-up
+    Date</label>
+    <input type="date" id="followUpDate">
+
+    <label for="priority">Application
+    Priority:</label>
+    <select id="priority">
+        <option value="High">High</option>
+        <option value="Medium"
+    selected>Medium</option>
+        <option value="Low">Low</option>
+    </select>
+
+    <select id="jobStatus">
+        <option 
+    value="Applied">Applied</option>
+        <option
+    value="Interview">Interview</option>
+        <option
+    value="Selected">Selected</option>
+        <option
+    value="Rejected">Rejected</option>
+        <option
+    value="Pending">Pending</option>
+    </select>
+    
+    <textarea id="applicationNotes"
+    placeholder="Application Notes"></textarea>
+
+    <button id="addBtn">Add Application</button>
+</div>
+    <button id="exportBtn">Export
+    Applications (CSV)</button>
+
+    <input type="file" id="importFile"
+    accept=".csv">
+    
+    <label for="priorityFilter">Filter by 
+    Priority:</label>
+    <select id="priorityFilter">
+        <option value="All">All Priorities</option>
+        <option value="High">High</option>
+        <option value="Medium">Medium</option>
+        <option value="Low">Low</option>
+    </select>
+
+<div id="applicationDetails"
+style="display:none;">
+    <h2>Application Details</h2>
+    <div
+id="applicationDetailsContent"></div>
+    <button
+onclick="document.getElementById('applicationDetails')
+.style.display='none'">
+        Close
+    </button>
+</div>
+
+    <div id="applicationList"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
